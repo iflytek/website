@@ -42,6 +42,11 @@ exclude = [
   # runners (GitHub Pages cold starts / temporary unavailability).
   # Referenced by skillhub blog posts; known-stable target.
   '^https://iflytek\.github\.io/skillhub/',
+  # GitHub account `isearchxsolve` has been deleted (profile returns
+  # 404) and its HER Hack #7 comment was removed with it. The HER Hack
+  # call-for-partners post keeps the account in its historical
+  # contributor table; exclude the dead profile link from the check.
+  '^https://github\.com/isearchxsolve$',
 ]
 
 # Retry flaky requests a couple of times before reporting them.
