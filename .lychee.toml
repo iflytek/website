@@ -42,6 +42,17 @@ exclude = [
   # runners (GitHub Pages cold starts / temporary unavailability).
   # Referenced by skillhub blog posts; known-stable target.
   '^https://iflytek\.github\.io/skillhub/',
+  # GitHub account `isearchxsolve` has been deleted (profile returns
+  # 404) and its HER Hack #7 comment was removed with it. The HER Hack
+  # call-for-partners post keeps the account in its historical
+  # contributor table; exclude the dead profile link from the check.
+  '^https://github\.com/isearchxsolve$',
+  # GitHub intermittently returns 503 Service Unavailable for blob
+  # pages from CI runners (secondary rate limits). These targets are
+  # known-stable; exclude them to avoid spurious failures.
+  '^https://github\.com/iflytek/dolphin-mcp-pilot/blob/main/docs/(API|FEATURES|INSTALLATION)\.md$',
+  '^https://github\.com/iflytek/domux/blob/main/docs/benchmark-report\.pdf$',
+  '^https://github\.com/iflytek/community/blob/master/(code-of-conduct\.md|CONTRIBUTING\.md|contribute/(discussions-guidelines|pull-request-guidelines)\.md)$',
 ]
 
 # Retry flaky requests a couple of times before reporting them.
