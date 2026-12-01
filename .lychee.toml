@@ -15,6 +15,8 @@ exclude = [
   '^https?://(www\.)?(twitter|x)\.com/',
   # LinkedIn rate-limits aggressively.
   '^https?://(www\.)?linkedin\.com/',
+  # Unavailable contributor profile cited by the Her Hack event.
+  '^https://github\.com/isearchxsolve/?$',
   # GitHub / GitLab pagination traps.
   'github\.com/.*/page/\d+',
   # npm registry returns 403 for private / renamed / non-existent scoped
