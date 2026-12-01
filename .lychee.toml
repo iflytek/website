@@ -15,6 +15,8 @@ exclude = [
   '^https?://(www\.)?(twitter|x)\.com/',
   # LinkedIn rate-limits aggressively.
   '^https?://(www\.)?linkedin\.com/',
+  # Unavailable contributor profile cited by the Her Hack event.
+  '^https://github\.com/isearchxsolve/?$',
   # GitHub / GitLab pagination traps.
   'github\.com/.*/page/\d+',
   # npm registry returns 403 for private / renamed / non-existent scoped
@@ -63,3 +65,9 @@ retry_wait_time = 2
 # of lychee's defaults 200/204/206/301/302/307/308).
 # 429 = Too Many Requests (transient rate-limit); 999 = LinkedIn rate-limit.
 accept = [200, 204, 206, 301, 302, 307, 308, 429, 999]
+
+# GitHub blob pages for these public docs intermittently return HTTP 503.
+# Check the same repository, revision and file on the raw content endpoint.
+remap = [
+  '^https://github\.com/iflytek/(community|dolphin-mcp-pilot|domux)/blob/(master|main)/([^?#]+\.(?:md|pdf))$ https://raw.githubusercontent.com/iflytek/$1/$2/$3',
+]
