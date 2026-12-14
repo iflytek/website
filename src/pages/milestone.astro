@@ -87,6 +87,24 @@ const milestones: Array<{
   link?: { href: string; zh: string; en: string };
 }> = [
   {
+    id: 'spark-ascend-qiming-award',
+    dateZh: '2026.12.12',
+    dateEn: 'Dec 12, 2026',
+    datetime: '2026-12-12',
+    project: 'sparkllm',
+    icon: 'tabler:award',
+    titleZh: '词元星火获昇腾开源启明奖',
+    titleEn: 'XHToken wins the Ascend Open Source Qiming Award',
+    descriptionZh: '合肥词元星火科技有限公司在北京举行的 2026 昇腾开源软件大会上获评“开源社区杰出贡献单位”。',
+    descriptionEn:
+      'XHToken was named an Outstanding Contributor Organization to the Open Source Community at the 2026 Ascend Open Source Software Conference in Beijing.',
+    link: {
+      href: 'https://mp.weixin.qq.com/s/9n7DaODwdwQt97nLFNS-Jg',
+      zh: '查看大会报道',
+      en: 'Read the conference announcement',
+    },
+  },
+  {
     id: 'iflytek-gosd-china-top30',
     dateZh: '2026.10',
     dateEn: 'Oct 2026',
@@ -562,6 +580,7 @@ const months = [
   { zh: '2026.09', en: 'Sep 2026' },
   { zh: '2026.10', en: 'Oct 2026' },
   { zh: '2026.11', en: 'Nov 2026' },
+  { zh: '2026.12', en: 'Dec 2026' },
 ];
 
 // A compact presentation model keeps the original horizontal map while the
@@ -823,6 +842,17 @@ const ganttGroups: Array<{ project: ProjectKey; items: GanttItem[] }> = [
     project: 'sparkllm',
     items: [
       {
+        sourceId: 'spark-ascend-qiming-award',
+        kind: 'point',
+        start: 16,
+        titleZh: '昇腾开源启明奖 · 开源社区杰出贡献单位',
+        titleEn: 'Ascend Open Source Qiming Award · Outstanding Contributor Organization',
+        dateZh: '2026.12.12',
+        dateEn: 'Dec 12, 2026',
+        barZh: '启明奖 · 12.12',
+        barEn: 'Qiming Award · Dec 12',
+      },
+      {
         sourceId: 'spark-ostac-short-paper',
         kind: 'point',
         start: 15,
@@ -978,8 +1008,8 @@ const stats = [
   },
 ];
 
-const periodZh = '2025.09 — 2026.11';
-const periodEn = 'Sep 2025 — Nov 2026';
+const periodZh = '2025.09 — 2026.12';
+const periodEn = 'Sep 2025 — Dec 2026';
 ---
 
 <Layout metadata={metadata}>
