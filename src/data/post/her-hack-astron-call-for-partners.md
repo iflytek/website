@@ -53,16 +53,16 @@ lang: 'zh'
 
 ### 奖励机制
 
-- **优胜奖**：第 1–5 期为人民币 500 元；第 6–8 期各设 1 名优胜奖，奖金为 100 美元，荣誉称号以当期公告为准；
+- **优胜奖**：第 1–5 期为人民币 500 元；第 6–9 期各设 1 名优胜奖，奖金为 100 美元，荣誉称号以当期公告为准；
 - **优秀贡献奖（若干）**：Astron 周边礼包（电子产品、帆布袋、虚拟会员、Token、咖啡券等）。
 
 > 获奖者名单公布后，请通过邮箱 **ifly_opensource@iflytek.com** 或**企业微信小助手**发送领奖信息。
 
 ## 赛题信息与赛事进展，第一时间同步
 
-以下按各期正式 Issue 及主办方结果留言整理，核对日期为 2026 年 12 月 4 日。时间统一使用北京时间（UTC+8）；原文仅有日期时保留日期，不补造时分。Issue 创建时间不等于赛题正式确定或开放提交时间，尤其第 2 期由已有需求纳入活动。
+赛程表列出各期赛题原帖、提交安排与主办方公布的结果。原帖创建时间和截止时刻均为北京时间（UTC+8），仅公布开放日期的期次保留原公告时区。第 2 期由已有 Issue 纳入活动。
 
-| 期数与赛题                                                   | Issue 创建时间   | 正式公告的提交安排                                                    | 实际结果公告                                                                                       |
+| 期数与赛题                                                   | 原帖创建时间     | 正式公告的提交安排                                                    | 实际结果公告                                                                                       |
 | ------------------------------------------------------------ | ---------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | [#1](https://github.com/iflytek/astron-agent/issues/1482)    | 2026-07-03 14:54 | 正文未明确起止日期                                                    | [2026-07-11 11:51](https://github.com/iflytek/astron-agent/issues/1482#issuecomment-4942166917)    |
 | [#2](https://github.com/iflytek/astron-agent/issues/1575)    | 2026-07-27 13:55 | 按任务完成并合并；正文未明确起止日期                                  | [2026-08-17 21:32](https://github.com/iflytek/astron-agent/issues/1575#issuecomment-5316749250)    |
@@ -72,12 +72,17 @@ lang: 'zh'
 | [#6](https://github.com/XHToken/Spark-X2.6/issues/9)         | 2026-09-07 19:58 | 2026-09-07–09-13；截止 09-13 24:00                                    | [2026-09-21 15:13](https://github.com/XHToken/Spark-X2.6/issues/9#issuecomment-5756767922)         |
 | [#7](https://github.com/XHToken/Spark-X2.6/issues/16)        | 2026-10-23 11:43 | 开放日为 2026-10-23（UTC，未注明时分）；截止北京时间 2026-11-01 07:59 | [2026-11-04 10:31](https://github.com/XHToken/Spark-X2.6/issues/16#issuecomment-6620944041)        |
 | [#8](https://github.com/XHToken/Spark-X2.6/issues/32)        | 2026-11-22 21:17 | 开放日为 2026-11-22（UTC）；截止北京时间 2026-12-01 07:59             | [2026-12-04 14:12](https://github.com/XHToken/Spark-X2.6/issues/32#issuecomment-7403188519)        |
+| [#9](https://github.com/XHToken/Spark-X2.6/discussions/35)   | 2026-12-04 17:03 | 开放日为 2026-12-04（UTC）；截止北京时间 2026-12-21 07:59             | 截稿后在赛题 Discussion 公布                                                                       |
 
 第 7 期为 **Spark-X2.6 公益应用场景挑战赛**，原截止时间为 2026-10-31 23:59 UTC，换算后为上表北京时间。第 5、6 期结果实际公布于 9 月 19 日、9 月 21 日，替代旧表预计日期；结果公布不代表奖金已经发放。第 1、2 期未明确的起止日期不沿用原预计表。
 
 **第 8 期 Spark × SkillHub Agent 技能实战挑战赛**优胜奖由 [Sheffett](https://github.com/w48669664-bit) 的个人作品[《三表验真台 CrossFoot-Local》](https://huggingface.co/XHToken/Spark-X2.6-4B/discussions/57)获得，奖金 100 美元。作者在 Apple M4 上运行 Spark-X2.6-4B，结合 SkillHub 的 crossfoot 技能核对 10 组合成财报，398 个金额字段中有 378 个与预设参考金额完全一致，基础提示词对照为 291 个。
 
 **Round 8 winner.** Sheffett won the USD 100 Spark × SkillHub Agent Skills prize for [CrossFoot-Local](https://huggingface.co/XHToken/Spark-X2.6-4B/discussions/57). The workbench checks financial statements locally and links each extracted amount to its source.
+
+**第 9 期 Spark × SkillHub 硬件实战挑战赛**要求参赛者用一项 SkillHub 技能，在实物设备或与其相连的本地电脑上运行 Spark-X2.6 官方模型或其衍生模型，用视频或连续图文展示一次真实输入、推理过程和可核对的输出。个人参赛不限性别，团队中女性须占实际贡献者的至少一半。请先在实际运行模型的 Hugging Face 讨论区发布完整作品，再到[第 9 期 GitHub Discussion](https://github.com/XHToken/Spark-X2.6/discussions/35) 留言登记作品直达链接。
+
+**Round 9 · Spark × SkillHub Hardware Challenge.** Use a SkillHub skill and run Spark-X2.6 or a derivative locally on a physical device or a connected computer. Show a real input and its output in a video or illustrated walkthrough. Publish your entry in the Hugging Face Discussions of the model you ran, then [register the link in the Round 9 discussion](https://github.com/XHToken/Spark-X2.6/discussions/35) by December 20 at 23:59 UTC. One winner receives USD 100.
 
 欢迎公益组织、行业组织、高校与开源社区[按模板提交出题 Issue](https://github.com/iflytek/astron-agent/issues/new?template=her-hack-astron-challenge.md)，共同把真实需求转化为可落地的开源赛题。也欢迎开发者持续通过官网、GitHub 话题页和社群关注赛事进展，及时参与每期挑战。
 
