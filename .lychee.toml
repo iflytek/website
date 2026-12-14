@@ -55,6 +55,10 @@ exclude = [
   '^https://github\.com/iflytek/dolphin-mcp-pilot/blob/main/docs/(API|FEATURES|INSTALLATION)\.md$',
   '^https://github\.com/iflytek/domux/blob/main/docs/benchmark-report\.pdf$',
   '^https://github\.com/iflytek/community/blob/master/(code-of-conduct\.md|CONTRIBUTING\.md|contribute/(discussions-guidelines|pull-request-guidelines)\.md)$',
+  # AICC 2026 conference site — its TLS certificate expired on
+  # 2026-12-11 and the operator has not renewed it. Referenced by the
+  # AICC 2026 event entry; exclude until the site renews its certificate.
+  '^https?://(www\.)?aicconf\.net/',
 ]
 
 # Retry flaky requests a couple of times before reporting them.
