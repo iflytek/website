@@ -59,6 +59,10 @@ exclude = [
   # 2026-12-11 and the operator has not renewed it. Referenced by the
   # AICC 2026 event entry; exclude until the site renews its certificate.
   '^https?://(www\.)?aicconf\.net/',
+  # Gitee blog — blog.gitee.com times out site-wide (including the root)
+  # from CI runners and non-CN networks since 2026-12-16. Referenced by
+  # the Gitee awards milestone entry; the URL itself is valid.
+  '^https?://(www\.)?blog\.gitee\.com/',
 ]
 
 # Retry flaky requests a couple of times before reporting them.
