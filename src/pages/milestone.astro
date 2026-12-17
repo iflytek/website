@@ -530,6 +530,24 @@ const milestones: Array<{
       en: 'View conference information',
     },
   },
+  {
+    id: 'agent-youth-open-source-seed-program',
+    dateZh: '2026.12.03',
+    dateEn: 'Dec 3, 2026',
+    datetime: '2026-12-03',
+    project: 'agent',
+    icon: 'tabler:award',
+    titleZh: 'Astron Agent 入选青年开源专项基金种子计划第二批「重点级项目」',
+    titleEn: 'Youth Open Source Fund selects Astron Agent as a key project',
+    descriptionZh: '12 月 3 日，青年开源专项基金种子计划公布第二批入选名单，Astron Agent 入选本批 24 个重点级项目。',
+    descriptionEn:
+      'On December 3, the Youth Open Source Fund named Astron Agent one of 24 key projects in the second round of its seed program.',
+    link: {
+      href: 'https://mp.weixin.qq.com/s/NEmZzuN_hX4Ja3QJyg0Teg',
+      zh: '查看第二批入选名单',
+      en: 'View the second-round selections',
+    },
+  },
 ];
 
 type GanttItem = {
@@ -562,6 +580,7 @@ const months = [
   { zh: '2026.09', en: 'Sep 2026' },
   { zh: '2026.10', en: 'Oct 2026' },
   { zh: '2026.11', en: 'Nov 2026' },
+  { zh: '2026.12', en: 'Dec 2026' },
 ];
 
 // A compact presentation model keeps the original horizontal map while the
@@ -571,6 +590,17 @@ const ganttGroups: Array<{ project: ProjectKey; items: GanttItem[] }> = [
   {
     project: 'agent',
     items: [
+      {
+        sourceId: 'agent-youth-open-source-seed-program',
+        kind: 'point',
+        start: 16,
+        titleZh: '青年开源专项基金种子计划 · 第二批重点级项目',
+        titleEn: 'Youth Open Source Fund seed program · Second-round key project',
+        dateZh: '2026.12.03',
+        dateEn: 'Dec 3, 2026',
+        barZh: '重点级 · 12.03',
+        barEn: 'Key project · Dec 3',
+      },
       {
         sourceId: 'agent-ostac-short-paper',
         kind: 'point',
@@ -978,8 +1008,8 @@ const stats = [
   },
 ];
 
-const periodZh = '2025.09 — 2026.11';
-const periodEn = 'Sep 2025 — Nov 2026';
+const periodZh = '2025.09 — 2026.12';
+const periodEn = 'Sep 2025 — Dec 2026';
 ---
 
 <Layout metadata={metadata}>
