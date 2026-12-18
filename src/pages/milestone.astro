@@ -85,6 +85,7 @@ const milestones: Array<{
   descriptionEn: string;
   highlights?: Array<{ zh: string; en: string }>;
   link?: { href: string; zh: string; en: string };
+  photoLink?: { href: string; zh: string; en: string };
 }> = [
   {
     id: 'spark-ascend-qiming-award',
@@ -102,6 +103,11 @@ const milestones: Array<{
       href: 'https://mp.weixin.qq.com/s/9n7DaODwdwQt97nLFNS-Jg',
       zh: '查看大会报道',
       en: 'Read the conference announcement',
+    },
+    photoLink: {
+      href: 'https://image.c114.com.cn/20261212/17970852451958.jpg',
+      zh: '查看颁奖现场照片',
+      en: 'View the award ceremony photo',
     },
   },
   {
@@ -1192,7 +1198,10 @@ const periodEn = 'Sep 2025 — Dec 2026';
                         const gridEnd = (item.end ?? item.start) + 1;
                         const titleId = `milestone-gantt-title-${group.project}-${itemIndex}`;
                         const descriptionId = `milestone-gantt-description-${group.project}-${itemIndex}`;
-                        const hasExternalLink = source.link?.href.startsWith('http') ?? false;
+                        const sourceLinks = [
+                          { link: source.link, icon: 'tabler:external-link' },
+                          { link: source.photoLink, icon: 'tabler:photo' },
+                        ];
 
                         return (
                           <div class="milestone-gantt__row milestone-gantt__item" role="row">
@@ -1222,24 +1231,31 @@ const periodEn = 'Sep 2025 — Dec 2026';
                                       {item.dateZh}
                                     </span>
                                   </time>
-                                  {source.link ? (
-                                    <a
-                                      class="milestone-gantt__source-link"
-                                      href={source.link.href}
-                                      target={hasExternalLink ? '_blank' : undefined}
-                                      rel={hasExternalLink ? 'noopener noreferrer' : undefined}
-                                    >
-                                      <Icon name="tabler:external-link" aria-hidden="true" />
-                                      <span
-                                        class="sr-only"
-                                        data-lang-zh={`打开${item.titleZh}：${source.link.zh}${hasExternalLink ? '（新标签页）' : ''}`}
-                                        data-lang-en={`Open ${item.titleEn}: ${source.link.en}${hasExternalLink ? ' (new tab)' : ''}`}
+                                  {sourceLinks.map(({ link, icon }) => {
+                                    if (!link) return null;
+                                    const hasExternalLink = link.href.startsWith('http');
+                                    return (
+                                      <a
+                                        class="milestone-gantt__source-link"
+                                        href={link.href}
+                                        target={hasExternalLink ? '_blank' : undefined}
+                                        rel={hasExternalLink ? 'noopener noreferrer' : undefined}
+                                        title={link.zh}
+                                        data-lang-title-zh={link.zh}
+                                        data-lang-title-en={link.en}
                                       >
-                                        打开{item.titleZh}：{source.link.zh}
-                                        {hasExternalLink ? '（新标签页）' : ''}
-                                      </span>
-                                    </a>
-                                  ) : null}
+                                        <Icon name={icon} aria-hidden="true" />
+                                        <span
+                                          class="sr-only"
+                                          data-lang-zh={`打开${item.titleZh}：${link.zh}${hasExternalLink ? '（新标签页）' : ''}`}
+                                          data-lang-en={`Open ${item.titleEn}: ${link.en}${hasExternalLink ? ' (new tab)' : ''}`}
+                                        >
+                                          打开{item.titleZh}：{link.zh}
+                                          {hasExternalLink ? '（新标签页）' : ''}
+                                        </span>
+                                      </a>
+                                    );
+                                  })}
                                 </span>
                               </div>
                             </div>
@@ -1954,6 +1970,10 @@ const periodEn = 'Sep 2025 — Dec 2026';
   .milestone-gantt__source-link:hover {
     background: var(--rc-surface-focus);
     color: var(--rc-focus);
+  }
+
+  .milestone-gantt__source-link + .milestone-gantt__source-link {
+    margin-left: 0.65rem;
   }
 
   .milestone-gantt__source-link:focus-visible,

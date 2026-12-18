@@ -59,7 +59,7 @@ export const events: Event[] = [
     descriptionEn:
       "This talk covers iFLYTEK Spark large model practices on domestic computing: starting with background, showcasing Spark's capabilities, exploring technical challenges and breakthroughs in domestic computing, introducing edge-side model open-source efforts, sharing industry deployment cases, and outlining future plans and ecosystem collaboration.",
     location: 'Beijing, China',
-    link: 'https://www.ieisystem.com/about/news/23435.html',
+    link: 'https://www.aicconf.net/',
   },
   {
     title: 'Focus on Efficiency, Not Compute',
