@@ -29,6 +29,7 @@ interface StatsCache {
 async function fetchProjectStats() {
   console.log('📊 Fetching project stats from GitHub API...');
 
+  const strict = process.env.REQUIRE_FRESH_PROJECT_STATS === 'true';
   const token = process.env.GITHUB_TOKEN;
   const octokit = new Octokit({ auth: token || undefined });
 
@@ -46,8 +47,11 @@ async function fetchProjectStats() {
       const data = parseYaml(content);
       if (data?.repo) {
         repos.push(data.repo);
+      } else if (strict) {
+        throw new Error('Missing repository');
       }
     } catch {
+      if (strict) throw new Error(`Invalid project metadata in ${file}`);
       console.warn(`  ⚠️  Failed to parse ${file}`);
     }
   }
@@ -89,6 +93,11 @@ async function fetchProjectStats() {
         console.warn(`  ❌ ${repo}: API failed, no cache available`);
       }
     }
+  }
+
+  // Scheduled refreshes must never publish a new timestamp on stale data.
+  if (strict && (failed > 0 || repos.length === 0)) {
+    throw new Error(`Incomplete project stats (${fetched}/${repos.length}). Keeping the previous cache.`);
   }
 
   // Save to cache
