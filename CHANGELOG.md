@@ -4,14 +4,29 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-15
+
 ### Added
 
+- **iFLYTEK GOSD China Top 30 Ranking**: Bilingual milestone in the Astron ecosystem timeline (October 2026) recording the verified No. 21 rank in the 2026 Global Open Source Development Report China company ranking — OpenRank score 1,109.71, 15 active repositories, 312 associated active developers — with the company ranking period, the report's separate August 2026 model snapshot, and links to the original Chinese ranking in section 3.2
+- **HER Hack-Astron Round 8 Winner Announced**: Published the winning entry 《三表验真台》 with the submission deadline, actual announcement time, and bilingual work summaries, linked to the official results and the Hugging Face submission
+- **HER Hack-Astron Round 9 Hardware Challenge**: Added the Spark × SkillHub hardware challenge to the partner recruitment page — schedule with announcement time, UTC open date and Beijing-time deadline, physical-demo requirement, and the submit-on-Hugging-Face-then-register-on-GitHub entry flow
+- **New Blog: Redash MCP Pilot**: Chinese technical blog post following the Dolphin MCP Pilot structure — walks through a signup trend dashboard from SQL execution and chart creation to dashboard-level date filters and verification, covering parameter merge behavior, in-place widget updates, per-request credentials, and the Docker Compose quickstart (40 registered tools and 23 referenced tool names verified against the source)
 - **OSTAC 2026 Short-Paper Acceptances**: Added November 17 acceptance milestones for SkillHub (2026-00282), Astron Agent (2026-00283), and Spark-X2.5 (2026-00284), based on the organizer notifications supplied by the maintainer. Preserved the full Chinese manuscript titles and identified English titles as display translations; described poster presentation and the November 21 session as planned, not completed.
 - **Astron Agent Recognition and Research Milestones**: Updated the November 10 OSCAR Open Source+ Peak Practice recognition from upcoming to announced. Added the November 14 Fourth OpenAtom Competition Excellence Award in the Open Source Basic Software and Solutions track and the November 16 OSTAC 2026 full-paper acceptance for the Astron Agent empirical study (2026-00281), with bilingual timeline entries and official event links.
 
 ### Changed
 
 - **Grouped SparkLLM Download Milestones**: Consolidated the one-million, 3.5-million, and five-million download milestones into one bilingual timeline row with three staggered date markers (2026-09-29, 2026-10-30, and 2026-11-09). Preserved the original dates, version/platform scopes, and official announcement links; the different scopes do not represent a directly comparable growth series.
+
+### Fixed
+
+- **Broken GitHub Profile Link in HER Hack-Astron Article**: The full-site link check returned 404 for a contributor's GitHub profile — removed the dead hyperlink while keeping the username and issue reference
+
+### Dependencies
+
+- **astro**: ^7.4.11 → ^7.5.0; **@astrojs/markdown-remark**: ^7.3.8 → ^7.4.0; **@astrojs/rss**: ^4.0.19 → ^4.0.20; **@astrojs/sitemap**: ^3.7.4 → ^3.7.7; **@astrojs/vercel**: ^11.0.21 → ^11.0.22; **@fontsource-variable/inter**: ^5.3.0 → ^5.3.1
+- **Dev Dependencies**: ESLint ^10.14.0 → ^10.16.0, TypeScript-ESLint 8.72.2 → 8.75.0, Prettier ^3.10.1 → ^3.10.2, globals ^17.14.0 → ^17.15.0, js-yaml ^4.3.2 → ^4.3.3, tailwind-merge ^3.7.0 → ^3.7.3, astro-compress ^2.4.3 → ^2.4.4, @iconify-json/tabler ^1.2.45 → ^1.2.50
 
 ## [0.8.0] - 2026-11-17
 
