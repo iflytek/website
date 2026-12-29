@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-09-06T09:23:43.113Z",
+  "updated_at": "2026-12-19T02:17:40.451Z",
   "repos": {
     "iflytek/astron-agent": {
-      "stars": 8920,
-      "forks": 870,
-      "updated_at": "2026-09-06T09:23:38.251Z"
+      "stars": 8951,
+      "forks": 920,
+      "updated_at": "2026-12-19T02:17:35.761Z"
     },
     "iflytek/astron-rpa": {
-      "stars": 5522,
-      "forks": 587,
-      "updated_at": "2026-09-06T09:23:38.855Z"
+      "stars": 5245,
+      "forks": 493,
+      "updated_at": "2026-12-19T02:17:36.203Z"
     },
     "iflytek/astronclaw-tutorial": {
-      "stars": 391,
-      "forks": 46,
-      "updated_at": "2026-09-06T09:23:39.416Z"
+      "stars": 364,
+      "forks": 44,
+      "updated_at": "2026-12-19T02:17:37.650Z"
     },
     "iflytek/dolphin-mcp-pilot": {
-      "stars": 14,
-      "forks": 15,
-      "updated_at": "2026-09-06T09:23:39.915Z"
+      "stars": 30,
+      "forks": 23,
+      "updated_at": "2026-12-19T02:17:38.031Z"
     },
     "iflytek/domux": {
-      "stars": 31,
+      "stars": 36,
       "forks": 13,
-      "updated_at": "2026-09-06T09:23:40.417Z"
+      "updated_at": "2026-12-19T02:17:38.442Z"
     },
     "harnessclaw/harnessclaw-engine": {
-      "stars": 271,
-      "forks": 95,
-      "updated_at": "2026-09-06T09:23:40.909Z"
+      "stars": 199,
+      "forks": 26,
+      "updated_at": "2026-12-19T02:17:38.863Z"
     },
     "harnessclaw/harnessclaw": {
-      "stars": 311,
-      "forks": 99,
-      "updated_at": "2026-09-06T09:23:41.443Z"
+      "stars": 264,
+      "forks": 50,
+      "updated_at": "2026-12-19T02:17:39.261Z"
     },
     "iflytek/iFly-Skills": {
-      "stars": 216,
-      "forks": 27,
-      "updated_at": "2026-09-06T09:23:41.969Z"
+      "stars": 218,
+      "forks": 24,
+      "updated_at": "2026-12-19T02:17:39.648Z"
     },
     "iflytek/memflywheel": {
-      "stars": 39,
-      "forks": 7,
-      "updated_at": "2026-09-06T09:23:42.557Z"
+      "stars": 42,
+      "forks": 8,
+      "updated_at": "2026-12-19T02:17:40.050Z"
     },
     "iflytek/skillhub": {
-      "stars": 5034,
-      "forks": 825,
-      "updated_at": "2026-09-06T09:23:43.112Z"
+      "stars": 5581,
+      "forks": 783,
+      "updated_at": "2026-12-19T02:17:40.451Z"
     }
   }
 }
